@@ -90,7 +90,8 @@ The search labels in `searched_by` are the names of the project's search tracks 
 - **The table copy.** Comparisons with the table use the copy of 4 November 2026; 25 cell pages were checked live on
   29 December 2026 and matched it.
 - **Sources not read in full** (behind paywalls; read only as free abstracts, catalogue entries or later free
-  descriptions): P. Lisonek and V. Singh, *Quantum codes from nearly self-orthogonal quaternary linear codes*, Des.
+  descriptions): K. Feng and Z. Ma, IEEE Trans. Inform. Theory 50 (2004) 3323-3325 (used as restated in
+  arXiv:1403.4060, arXiv:2601.18590 and arXiv:2610.14192); P. Lisonek and V. Singh, *Quantum codes from nearly self-orthogonal quaternary linear codes*, Des.
   Codes Cryptogr. 73 (2014) 417-424; J. Bierbrauer and Y. Edel, *Quantum twisted codes*, J. Combin. Des. 8 (2000)
   174-188; R. Dastbasteh and P. Lisonek, *Additive twisted codes: new distance bounds and infinite families of quantum
   codes*, Des. Codes Cryptogr. (2025), doi:10.1007/s10623-024-01552-1 (their WCC 2024 version was read); the 2026
