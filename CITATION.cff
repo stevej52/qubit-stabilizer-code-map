@@ -6,7 +6,7 @@ authors:
   - family-names: Johnson
     given-names: Steven Joseph
 version: "1.0.0"
-date-released: "[COORDINATOR: release date, YYYY-MM-DD]"
+date-released: "2026-12-29"
 license: CC-BY-4.0
 repository-code: "https://github.com/stevej52/qubit-stabilizer-code-map"
 abstract: "A dataset of the 33152 places (n, k) with n up to 256 of the qubit stabilizer code table: for each, our verdict (closed; table already beaten by a published or derived code; candidate on hold; follows from our own code; room, searched; room, never searched), our own codes and their status, distances derived from published codes by standard rules, values from public sources outside the table with their source, and which searches covered the place; with a ranked list of 29346 targets and the list of searches. Table values are not reproduced except one cited value per place where a verdict about our codes needs it."

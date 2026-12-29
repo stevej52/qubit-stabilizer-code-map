@@ -1,7 +1,7 @@
 # A map of the qubit stabilizer code table up to 256 qubits
 
 **Publisher:** Steven Joseph Johnson
-**Version:** 1.0.0, [COORDINATOR: release date, YYYY-MM-DD] (not yet released)
+**Version:** 1.0.0, 2026-12-29
 
 ## What this is
 
@@ -13,13 +13,13 @@ better codes could still contribute, and to keep searches from repeating publish
 
 **What is not here: the table itself.** The table's lower and upper bounds are not reproduced. Only where a claim
 about one of our codes needs it (our code is above the table's lower bound) does a place carry one cited value, the
-table's lower bound (`table_lower_cited`, 550 places), as listed at codetables.de (M. Grassl, *Bounds on the minimum distance of additive quantum codes*) in the copy of 4 November 2026 used by the map; a sample of 25 cell pages was opened live on 29 December 2026 and matched that copy in both bounds. For every other place, read the bounds on the cell page,
+table's lower bound (`table_lower_cited`, 550 places), as listed at codetables.de (M. Grassl, *Bounds on the minimum distance of additive quantum codes*) in Marin Girard's snapshot of codetables.de taken 4 November 2026 (`comparison/codetables-2026-11-04.csv` in his repository MarinAndreGirard/qubit-stabilizer-codes-2026, which accompanies arXiv:2611.08744 and is MIT for code and CC BY 4.0 for his own codes and data; the snapshot itself is Markus Grassl's published data and is not covered by those licences). The whole live table, all 33,152 cells, matched that snapshot when it was read on 28 December 2026 and again on 29 December 2026. For every other place, read the bounds on the cell page,
 `https://www.codetables.de/QECC.php?q=4&n=<n>&k=<k>`. Values from public sources outside the table (boards, deposits,
 papers) are given, one per place and only where a verdict rests on one, with their source in
 `public_source_outside_table`; the short source names are defined in `data/sources.csv`. In `targets.csv`, `need_d`
 is left blank where it is simply one more than the table's lower bound.
 
-**Credit.** Steven Joseph Johnson is the publisher and directed the work; the ideas, constructions, programs, computations and writing were done almost entirely by AI systems (Anthropic's Claude, OpenAI's Codex, Google's Gemini), named per item where the record shows who did what. Exception stated as fact: the Mobius-strip starting idea was Steven Joseph Johnson's. Earlier published work is credited wherever it is used. The Claude models recorded are Claude Opus 5.5 and Claude Fable 5.2; where the record does not show which system or model did a part, the tables say "not recorded".
+**Credit.** Steven Joseph Johnson is the publisher and directed the work; the ideas, constructions, programs, computations and writing were done almost entirely by AI systems (Anthropic's Claude, OpenAI's Codex, Google's Gemini), named per item where the record shows who did what. Exception stated as fact: some starting ideas were Steven Joseph Johnson's: the Mobius strip, the piano pattern (search tracks CHORD1 and CHORD2) and Brennan's 1905 twin-gyrostat linkage as a gear pair (track GEAR1); every code from those tracks says so in its row, while the constructions, searches and proofs are credited to the AI systems. Earlier published work is credited wherever it is used. The Claude models are Claude Opus 5.5 (the work of 28-29 December 2026) and, for the earlier work of 24-27 December 2026 (the [[171,158,4]] and [[172,159,4]] codes among it), most likely Claude Fable 5.2, which is not recorded with certainty; Gemini's model is recorded for the final sweep (gemini-4-carbon). Where the record does not show which system or model did a part, the tables say "not recorded".
 
 ## Verdicts
 
@@ -63,6 +63,13 @@ publisher's two earlier releases or in others' work.
 | `data/counts.json` | | the counts in this README |
 | `verify.py` | | checks the checksums, the row counts, the verdict counts and the consistency of the three files |
 
+**How the targets are ranked.** Each target is a place where a new code would need one more than the best public,
+derived or own distance. Places are left out where that exceeds the upper bound, and closed places. The order: places
+where every known routine route (shortening, added checks, Construction X) is proved absent come first (none at
+present), then the smallest gap between the needed distance and the upper bound, then the fewest checks, then the
+smallest `n`. 29,348 places are not closed; the two of them that are not targets are 171/158 and 172/159, where
+the [[171,158,4]] and [[172,159,4]] of the companion release meet the upper bound 4, so no better code is possible.
+
 Columns of `targets.csv`: `parents_at_goal` counts public parents that could reach the goal by one routine step;
 the `*_absent` and `*_untested` columns count those proved not to reach it, or not yet tested, for shortening, added
 checks and Construction X; `class` is C (some route untested) or D (no known parent).
@@ -78,7 +85,8 @@ that turned out to be published or derived: it warned for 67 (98.5%); the miss, 
 own [[241,217,5]] by a published one-site extension that is not one of the map's rules. That test uses the finds the
 map was built from, so it says little about the next search.
 The search labels in `searched_by` are the names of the project's search tracks (with machine names replaced by
-`LX`); `data/searches.csv` describes each.
+`LX`); `data/searches.csv` describes each, and its column `starting_idea` names the tracks whose starting idea was
+Steven Joseph Johnson's.
 
 ## Limits
 
@@ -86,9 +94,9 @@ The search labels in `searched_by` are the names of the project's search tracks 
   text), Zenodo (keyword search), GitHub (search), the QEC Challenge index, QArena, CertBounds, VerifyHash and OpenRSI
   boards, open journals and theses, and the sources these cite. They were run with AI assistants between 24 and 29 December 2026.
   Coverage is incomplete: above all for work behind paywalls, for files that search engines do not index, and for
-  anything posted after the last sweep. [COORDINATOR: one line on the final news sweep of 28-29 Dec (QArena, VerifyHash, OpenRSI, Zenodo, arXiv): what was read, and that nothing reached these codes]
-- **The table copy.** Comparisons with the table use the copy of 4 November 2026; 25 cell pages were checked live on
-  29 December 2026 and matched it.
+  anything posted after the last sweep. The places of our 349 derived parameter sets were last checked against public sources by the prior-art sweep and credit search of 28 December 2026 (the 25 at n = 241-247 again on 29 December 2026). The final sweep of material posted 24-29 December 2026 covered the 201 possibly new sizes of the companion release and found none.
+- **The table copy.** Comparisons with the table use Marin Girard's snapshot of 4 November 2026 (credited above); the
+  whole live table matched it in all 33,152 cells on 28 and on 29 December 2026.
 - **Sources not read in full** (behind paywalls; read only as free abstracts, catalogue entries or later free
   descriptions): K. Feng and Z. Ma, IEEE Trans. Inform. Theory 50 (2004) 3323-3325 (used as restated in
   arXiv:1403.4060, arXiv:2601.18590 and arXiv:2610.14192); P. Lisonek and V. Singh, *Quantum codes from nearly self-orthogonal quaternary linear codes*, Des.
@@ -117,7 +125,7 @@ Standard library only.
 
 ## Licence and citation
 
-[CC BY 4.0](LICENSE-CC-BY-4.0.txt) for the data and this text; [MIT](LICENSE-MIT.txt) for `verify.py`. Cite as:
+[CC BY 4.0](LICENSE-CC-BY-4.0.txt) (that file is a short summary with a link to the full legal text) for the data and this text; [MIT](LICENSE-MIT.txt) for `verify.py`. Cite as:
 Steven Joseph Johnson, *A map of the qubit stabilizer code table up to 256 qubits*, version 1.0.0,
 https://github.com/stevej52/qubit-stabilizer-code-map. When you use a value from `public_source_outside_table`, cite
 its source; for table values, cite codetables.de.
