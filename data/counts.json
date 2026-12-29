@@ -1,0 +1,23 @@
+{
+  "ours_status": {
+    "not published, not new": 349,
+    "possibly new, on hold": 201,
+    "published": 561
+  },
+  "places": 33152,
+  "searches": 169,
+  "table_lower_cited": 550,
+  "target_class": {
+    "C some untested": 21490,
+    "D no known parent": 7856
+  },
+  "targets": 29346,
+  "verdicts": {
+    "candidate on hold": 86,
+    "closed": 3804,
+    "follows from our own code": 115,
+    "room, never searched": 13935,
+    "room, searched": 10988,
+    "room, table already beaten by a published or derived code": 4224
+  }
+}
